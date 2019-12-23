@@ -98,7 +98,7 @@ not. The overall process for how a kernel sends a signal are below.
 As a flowchart
 
 ![Signal lifecycle
-diagram](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/signals/drawings/signal_lifecycle.png)
+diagram](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/signals/drawings/signal_lifecycle.png)
 
 Here are some common signals that you will see thrown around.
 

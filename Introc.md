@@ -1626,7 +1626,7 @@ Currently, our memory looks like the following image. There is nothing
 in those boxes
 
 ![Struct pointing to 11 empty
-boxes](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/introc/drawings/memory_model_empty.png)
+boxes](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/introc/drawings/memory_model_empty.png)
 
 So what happens when we assign length? The first four boxes are filled
 with the value of the variable at length. The rest of the space is left
@@ -1638,7 +1638,7 @@ bhuvan_name->length = length;
 ```
 
 ![Struct pointing to 11 boxes, 4 filled with 0006, 7
-junk](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/introc/drawings/memory_model_length.png)
+junk](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/introc/drawings/memory_model_length.png)
 
 Now, we can write a string to the end of our struct with the following
 call.
@@ -1648,7 +1648,7 @@ strcpy(bhuvan_name->c_str, to_convert);
 ```
 
 ![Struct pointing to 11 boxes, 4 filled with 0006, 7 the stirng
-“bhuvan”](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/introc/drawings/memory_model_full.png)
+“bhuvan”](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/introc/drawings/memory_model_full.png)
 
 We can even do a sanity check to make sure that the strings are equal.
 
@@ -1689,7 +1689,7 @@ struct picture{
 You think the picture looks like this. One box is four bytes.
 
 ![Six box
-struct](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/introc/drawings/struct_clean.png)
+struct](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/introc/drawings/struct_clean.png)
 
 <span id="fig:clean_struct" label="fig:clean_struct">\[fig:clean\_struct\]</span>
 
@@ -1709,7 +1709,7 @@ struct picture{
 Visually, we’d add two extra boxes to our diagram
 
 ![Eight box struct, two boxes of
-slop](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/introc/drawings/struct_slop.png)
+slop](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/introc/drawings/struct_slop.png)
 
 <span id="fig:sloppy_struct" label="fig:sloppy_struct">\[fig:sloppy\_struct\]</span>
 

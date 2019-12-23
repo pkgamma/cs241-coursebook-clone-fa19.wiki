@@ -1487,7 +1487,7 @@ data block numbers in the inode to their locations on disk. These aren’t
 pointers so much as indices into an array.
 
 ![Sample file filling
-up](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/filesystems/images/sample_file.png)
+up](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/filesystems/images/sample_file.png)
 
 We will assume that a data block is 4 KiB.
 

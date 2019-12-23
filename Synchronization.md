@@ -2317,7 +2317,7 @@ queue, the current items in the buffer form a train that appears to
 circle the track
 
 ![Ring Buffer
-Visualization](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/synchronization/drawings/ring_buffer.png)
+Visualization](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/synchronization/drawings/ring_buffer.png)
 
 A simple (single-threaded) implementation is shown below. Note, enqueue
 and dequeue do not guard against underflow or overflow. It’s possible to

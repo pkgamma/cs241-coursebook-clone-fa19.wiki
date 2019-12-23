@@ -255,7 +255,7 @@ our current heap size is 64K. Let’s say that our heap looks like the
 following table.
 
 ![Empty heap
-blocks](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/heap_empty.png)
+blocks](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/heap_empty.png)
 
 If a new malloc request for 2KiB is executed (`malloc(2048)`), where
 should `malloc` reserve the memory? It could use the last 2KiB hole,
@@ -268,20 +268,20 @@ perfect-fit strategy finds the smallest hole that is of sufficient size
 (at least 2KiB):
 
 ![Best fit finds an exact
-match](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/heap_best_fit.png)
+match](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/heap_best_fit.png)
 
 A worst-fit strategy finds the largest hole that is of sufficient size
 so break the 30KiB hole into two:
 
 ![Worst fit finds the worst
-match](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/heap_worst_fit.png)
+match](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/heap_worst_fit.png)
 
 A first-fit strategy finds the first available hole that is of
 sufficient size so break the 16KiB hole into two. We don’t even have to
 look through the entire heap\!
 
 ![First fit finds the first
-match](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/heap_first_fit.png)
+match](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/heap_first_fit.png)
 
 One thing to keep in mind is those placement strategies don’t need to
 replace the block. For example, our first fit allocator could’ve
@@ -412,14 +412,14 @@ blocks\! Please enjoy the following ASCII art. bt is short for boundary
 tag.
 
 ![3 Adjacent Memory
-blocks](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/malloc_patching.png)
+blocks](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/malloc_patching.png)
 
 We will have implicit pointers in our next block, meaning that we can
 get from one block to another using addition. This is in contrast to an
 explicit `metadata *next` field in our meta block.
 
 ![Malloc
-addition](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/malloc_addition.png)
+addition](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/malloc_addition.png)
 
 One can grab the next block by finding the end of the current one. That
 is what we mean by “implicit list”.
@@ -524,7 +524,7 @@ have a block that looks like this, we want to spit if the allocation is
 let’s say 16 bytes The split we’ll have to do is the following.
 
 ![Malloc
-split](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/malloc_split.png)
+split](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/malloc_split.png)
 
 This is before alignment concerns as well.
 
@@ -607,7 +607,7 @@ Take for example a double coalesce. If we wanted to free the middle
 block we need to turn the surrounding blocks into one big blocks
 
 ![Free double
-coalesce](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/malloc_double_coalesce.png)
+coalesce](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/malloc_double_coalesce.png)
 
 ### Performance
 
@@ -648,7 +648,7 @@ typedef struct {
 Here is what that would look like along with our implicit linked list
 
 ![Free
-list](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/free_list.png)
+list](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/free_list.png)
 
 Where do we store the pointers of our linked list? A simple trick is to
 realize that the block itself is not being used and store the next and
@@ -667,7 +667,7 @@ There are edge cases though, consider how to maintain your free list if
 also double coalescing. We’ve included a figure with a common mistake.
 
 ![Free list good and bad
-coalesce](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/malloc/drawings/free_list_ptrs.png)
+coalesce](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/malloc/drawings/free_list_ptrs.png)
 
 We recommend when trying to implement malloc that you draw out all the
 cases conceptually and then write the code.

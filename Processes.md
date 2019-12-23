@@ -300,7 +300,7 @@ the following.
         program is compiled with the DEBUG flag.
 
 ![Process address
-space](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/processes/drawings/address_space.png)
+space](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/processes/drawings/address_space.png)
 
 ### Other Contents
 
@@ -499,7 +499,7 @@ Imagine that we ran this program like so
     $ ./ssort 1 3 2 4
 
 ![Timing of sorting 1, 3, 2,
-4](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/processes/drawings/sleepsort_timing.png)
+4](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/processes/drawings/sleepsort_timing.png)
 
 The algorithm isn’t actually O(N) because of how the system scheduler
 works. In essence, this program outsources the actual sorting to the
@@ -1226,7 +1226,7 @@ program. Meanwhile, the parent uses `wait` (or `waitpid`) to wait for
 the child process to finish.
 
 ![Fork, exec, wait
-diagram](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/processes/drawings/fork_exec_wait.png)
+diagram](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/processes/drawings/fork_exec_wait.png)
 
 ``` c
 [language=C]

@@ -2,7 +2,7 @@
 # Coursebook
 
 <p align="center">
-    <img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/duck-alpha-cropped.png" width="50%" class="emoji"/>
+    <img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/duck-alpha-cropped.png" width="50%" class="emoji"/>
 </p>
 
 This coursebook is being built by students and faculty from the University of Illinois. It is based on a crowd-source authoring wikibook experiment by Lawrence Angrave from CS @ Illinois, but is now its own .tex based project. Its source code is located at [the Github link](https://github.com/illinois-cs241/coursebook) which you can find a pdf version of the book as well.
@@ -11,16 +11,16 @@ This book is an introduction to programming in C, and system programming (proces
 
 -- Bhuvy
 
-<h3 id="one-big-pdf" class="title-text"><a href="https://github.com/illinois-cs241/coursebook/tree/pdf_deploy/main.pdf" alt="PDF Version" class="wiki-link">One Big PDF<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" style="margin-left: 10px;" width="auto" height="50px"> </a></h3>
+<h3 id="one-big-pdf" class="title-text"><a href="https://github.com/illinois-cs241/coursebook/tree/pdf_deploy/main.pdf" alt="PDF Version" class="wiki-link">One Big PDF<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" style="margin-left: 10px;" width="auto" height="50px"> </a></h3>
 
-<h3 id="one-big-epub" class="title-text"><a href="https://github.com/illinois-cs241/coursebook/tree/epub_deploy/main.epub" alt="Epub Versions" class="wiki-link">One Big EPUB<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/epub_icon.png" style="margin-left: 10px;" width="auto" height="50px"> </a></h3>
+<h3 id="one-big-epub" class="title-text"><a href="https://github.com/illinois-cs241/coursebook/tree/epub_deploy/main.epub" alt="Epub Versions" class="wiki-link">One Big EPUB<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/epub_icon.png" style="margin-left: 10px;" width="auto" height="50px"> </a></h3>
 
 
 
-## 1. [Introduction](./Introduction) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/introduction.pdf) 
+## 1. [Introduction](./Introduction) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/introduction.pdf) 
 1. [Authors](./Introduction#authors)
 
-## 2. [Background](./Background) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/background.pdf) 
+## 2. [Background](./Background) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/background.pdf) 
 1. [Systems Architecture](./Background#systems-architecture)
 2. [Debugging and Environments](./Background#debugging-and-environments)
 3. [Valgrind](./Background#valgrind)
@@ -29,7 +29,7 @@ This book is an introduction to programming in C, and system programming (proces
 6. [Homework 0](./Background#homework-0)
 7. [UIUC Specific Guidelines](./Background#uiuc-specific-guidelines)
 
-## 3. [The C Programming Language](./Introc) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/introc.pdf) 
+## 3. [The C Programming Language](./Introc) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/introc.pdf) 
 1. [History of C](./Introc#history-of-c)
 2. [Crash course introduction to C](./Introc#crash-course-introduction-to-c)
 3. [Language Facilities](./Introc#language-facilities)
@@ -43,7 +43,7 @@ This book is an introduction to programming in C, and system programming (proces
 11. [Questions/Exercises](./Introc#questions/exercises)
 12. [Rapid Fire: Pointer Arithmetic](./Introc#rapid-fire:-pointer-arithmetic)
 
-## 4. [Processes](./Processes) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/processes.pdf) 
+## 4. [Processes](./Processes) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/processes.pdf) 
 1. [File Descriptors](./Processes#file-descriptors)
 2. [Processes](./Processes#processes)
 3. [Process Contents](./Processes#process-contents)
@@ -54,7 +54,7 @@ This book is an introduction to programming in C, and system programming (proces
 8. [Further Reading](./Processes#further-reading)
 9. [Questions/Exercises](./Processes#questions/exercises)
 
-## 5. [Memory Allocators](./Malloc) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/malloc.pdf) 
+## 5. [Memory Allocators](./Malloc) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/malloc.pdf) 
 1. [Introduction](./Malloc#introduction)
 2. [C Memory Allocation API](./Malloc#c-memory-allocation-api)
 3. [Intro to Allocating](./Malloc#intro-to-allocating)
@@ -65,7 +65,7 @@ This book is an introduction to programming in C, and system programming (proces
 8. [Topics](./Malloc#topics)
 9. [Questions/Exercises](./Malloc#questions/exercises)
 
-## 6. [Threads](./Threads) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/threads.pdf) 
+## 6. [Threads](./Threads) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/threads.pdf) 
 1. [Processes vs threads](./Threads#processes-vs-threads)
 2. [Thread Internals](./Threads#thread-internals)
 3. [Simple Usage](./Threads#simple-usage)
@@ -74,7 +74,7 @@ This book is an introduction to programming in C, and system programming (proces
 6. [Topics](./Threads#topics)
 7. [Questions](./Threads#questions)
 
-## 7. [Synchronization](./Synchronization) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/synchronization.pdf) 
+## 7. [Synchronization](./Synchronization) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/synchronization.pdf) 
 1. [Mutex](./Synchronization#mutex)
 2. [Condition Variables](./Synchronization#condition-variables)
 3. [Thread-Safe Data Structures](./Synchronization#thread-safe-data-structures)
@@ -90,7 +90,7 @@ This book is an introduction to programming in C, and system programming (proces
 13. [Topics](./Synchronization#topics)
 14. [Questions](./Synchronization#questions)
 
-## 8. [Deadlock](./Deadlock) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/deadlock.pdf) 
+## 8. [Deadlock](./Deadlock) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/deadlock.pdf) 
 1. [Resource Allocation Graphs](./Deadlock#resource-allocation-graphs)
 2. [Coffman Conditions](./Deadlock#coffman-conditions)
 3. [Approaches to Solving Livelock and Deadlock](./Deadlock#approaches-to-solving-livelock-and-deadlock)
@@ -99,7 +99,7 @@ This book is an introduction to programming in C, and system programming (proces
 6. [Topics](./Deadlock#topics)
 7. [Questions](./Deadlock#questions)
 
-## 9. [Virtual Memory and Interprocess Communication](./Ipc) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/ipc.pdf) 
+## 9. [Virtual Memory and Interprocess Communication](./Ipc) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/ipc.pdf) 
 1. [Translating Addresses](./Ipc#translating-addresses)
 2. [mmap](./Ipc#mmap)
 3. [Pipes](./Ipc#pipes)
@@ -109,7 +109,7 @@ This book is an introduction to programming in C, and system programming (proces
 7. [Topics](./Ipc#topics)
 8. [Questions](./Ipc#questions)
 
-## 10. [Scheduling](./Scheduling) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/scheduling.pdf) 
+## 10. [Scheduling](./Scheduling) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/scheduling.pdf) 
 1. [High Level Scheduler Overview](./Scheduling#high-level-scheduler-overview)
 2. [Measurements](./Scheduling#measurements)
 3. [Measures of Efficiency](./Scheduling#measures-of-efficiency)
@@ -118,7 +118,7 @@ This book is an introduction to programming in C, and system programming (proces
 6. [Topics](./Scheduling#topics)
 7. [Questions](./Scheduling#questions)
 
-## 11. [Networking](./Networking) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/networking.pdf) 
+## 11. [Networking](./Networking) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/networking.pdf) 
 1. [The OSI Model](./Networking#the-osi-model)
 2. [Layer 3: The Internet Protocol](./Networking#layer-3:-the-internet-protocol)
 3. [Layer 4: TCP and Client](./Networking#layer-4:-tcp-and-client)
@@ -130,7 +130,7 @@ This book is an introduction to programming in C, and system programming (proces
 9. [Topics](./Networking#topics)
 10. [Questions](./Networking#questions)
 
-## 12. [Filesystems](./Filesystems) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/filesystems.pdf) 
+## 12. [Filesystems](./Filesystems) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/filesystems.pdf) 
 1. [What is a filesystem?](./Filesystems#what-is-a-filesystem?)
 2. [Storing data on disk](./Filesystems#storing-data-on-disk)
 3. [Permissions and bits](./Filesystems#permissions-and-bits)
@@ -142,7 +142,7 @@ This book is an introduction to programming in C, and system programming (proces
 9. [Topics](./Filesystems#topics)
 10. [Questions](./Filesystems#questions)
 
-## 13. [Signals](./Signals) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/signals.pdf) 
+## 13. [Signals](./Signals) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/signals.pdf) 
 1. [The Deep Dive of Signals](./Signals#the-deep-dive-of-signals)
 2. [Sending Signals](./Signals#sending-signals)
 3. [Handling Signals](./Signals#handling-signals)
@@ -151,14 +151,14 @@ This book is an introduction to programming in C, and system programming (proces
 6. [Topics](./Signals#topics)
 7. [Questions](./Signals#questions)
 
-## 14. [Security](./Security) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/security.pdf) 
+## 14. [Security](./Security) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/security.pdf) 
 1. [Security Terminology and Ethics](./Security#security-terminology-and-ethics)
 2. [Security in C Programs](./Security#security-in-c-programs)
 3. [Cyber Security](./Security#cyber-security)
 4. [Topics](./Security#topics)
 5. [Review](./Security#review)
 
-## 15. [Review](./Review) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/review.pdf) 
+## 15. [Review](./Review) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/review.pdf) 
 1. [C](./Review#c)
 2. [Processes](./Review#processes)
 3. [Memory](./Review#memory)
@@ -170,17 +170,17 @@ This book is an introduction to programming in C, and system programming (proces
 9. [Security](./Review#security)
 10. [Signals](./Review#signals)
 
-## 16. [Honors topics](./Honors) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/honors.pdf) 
+## 16. [Honors topics](./Honors) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/honors.pdf) 
 1. [The Linux Kernel](./Honors#the-linux-kernel)
 2. [Containerization](./Honors#containerization)
 
-## 17. [Appendix](./Appendix) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/appendix.pdf) 
+## 17. [Appendix](./Appendix) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/appendix.pdf) 
 1. [Shell](./Appendix#shell)
 2. [Stack Smashing](./Appendix#stack-smashing)
 3. [Assorted Man Pages](./Appendix#assorted-man-pages)
 4. [System Programming Jokes](./Appendix#system-programming-jokes)
 
-## 18. [Post Mortems](./Post_Mortems) [<img src="https://raw.githubusercontent.com/illinois-cs241/coursebook/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/post_mortems.pdf) 
+## 18. [Post Mortems](./Post_Mortems) [<img src="https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/_images/pdf_icon.png" width="auto" height="50px" />](https://github.com/illinois-cs241/coursebook/blob/pdf_deploy/post_mortems.pdf) 
 1. [Shell Shock](./Post_Mortems#shell-shock)
 2. [Heartbleed](./Post_Mortems#heartbleed)
 3. [Dirty Cow](./Post_Mortems#dirty-cow)

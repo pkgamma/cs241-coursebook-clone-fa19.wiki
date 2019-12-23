@@ -128,7 +128,7 @@ processes or used internally by the operating system. Implied from the
 name, imagine a page table as a table.
 
 ![Explicit Frame
-Table](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/frame_table.png)
+Table](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/frame_table.png)
 
 In practice, we will omit the first column because it will always be
 sequentially 0, 1, 2, etc and instead we’ll use the offset from the
@@ -154,18 +154,18 @@ So to give an example say we have the virtual address above. How would
 we split it up using a one-page table to frame scheme?
 
 ![Splitting
-Address](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/address_split.png)
+Address](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/address_split.png)
 
 We can imagine the steps to dereference as one process. In general, it
 looks like the following.
 
 ![One level
-dereference](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/level_split.png)
+dereference](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/level_split.png)
 
 The way to read from a particular address above is visualized below.
 
 ![One level dereference
-example](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/level_split_filled.png)
+example](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/level_split_filled.png)
 
 And if we were reading from it, ’return’ that value. This sounds like a
 perfect solution. Take each address and map it to a virtual address in
@@ -197,7 +197,7 @@ next level of tables, som sub-tables may be omitted. An example, a
 two-level page table for a 32-bit architecture is shown below.
 
 ![Three Way Address
-Split](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/three_address_split.png)
+Split](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/three_address_split.png)
 
 So what is the intuition for dereferencing an address? First, the MMU
 takes the top-level page table and find the `Index1`’th entry. That will
@@ -212,12 +212,12 @@ write.
 In one diagram, the dereference looks like the following image.
 
 ![Full page table
-dereference](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/multi_level_split.png)
+dereference](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/multi_level_split.png)
 
 Following our example, here is what the dereference would look like.
 
 ![Full page example
-dereference](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/multi_level_filled.png)
+dereference](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/multi_level_filled.png)
 
 #### Calculating Size Concerns
 
@@ -644,7 +644,7 @@ processes** and connects their standard outs/stdins with pipes the trail
 looks something like this.
 
 ![Pipe Process Filedescriptor
-redirection](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/ipc/drawings/pipe_process.png)
+redirection](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/ipc/drawings/pipe_process.png)
 
 The numbers in the pipes are the file descriptors for each process and
 the arrow represents the redirect or where the output of the pipe is

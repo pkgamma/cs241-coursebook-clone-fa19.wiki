@@ -296,7 +296,7 @@ Unless otherwise stated
 ### Shortest Job First (SJF)
 
 ![Shortest job first
-scheduling](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/scheduling/drawings/sjf.png)
+scheduling](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/scheduling/drawings/sjf.png)
 
   - P1 Arrival: 0ms
 
@@ -346,7 +346,7 @@ left, that is a variant of PSJF called Shortest Remaining Time First
 (SRTF).
 
 ![Preemptive Shortest Job First
-scheduling](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/scheduling/drawings/psjf.png)
+scheduling](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/scheduling/drawings/psjf.png)
 
   - P2 at 0ms
 
@@ -380,7 +380,7 @@ Then P4 runs, then P5 runs.
 ### First Come First Served (FCFS)
 
 ![First come first serve
-scheduling](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/scheduling/drawings/fcfs.png)
+scheduling](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/scheduling/drawings/fcfs.png)
 
   - P2 at 0ms
 
@@ -424,7 +424,7 @@ the time quanta approaches to infinity, Round Robin will be equivalent
 to FCFS.
 
 ![Round Robin
-Scheduling](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/scheduling/drawings/rr.png)
+Scheduling](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/scheduling/drawings/rr.png)
 
   - P1 Arrival: 0ms
 

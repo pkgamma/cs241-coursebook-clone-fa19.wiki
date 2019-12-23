@@ -94,7 +94,7 @@ address space. The pthread library allocates some stack space and uses
 the `clone` function call to start the thread at that stack address.
 
 ![Thread stack
-visualization](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/threads/drawings/thread_stack.png)
+visualization](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/threads/drawings/thread_stack.png)
 
 A program can have more than one thread running inside a process. The
 programget the first thread for free\! It runs the code you write inside
@@ -107,7 +107,7 @@ part of the same process. Thus they can all see the heap, the global
 variables, and the program code.
 
 ![Threads pointing to the same place in the
-heap](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/threads/drawings/thread_stack_pointer.png)
+heap](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/threads/drawings/thread_stack_pointer.png)
 
 Thus, a program can have two (or more) CPUs working on your program at
 the same time and inside the same process. It’s up to the operating
@@ -304,13 +304,13 @@ contains eax).
 Consider this access pattern.
 
 ![Thread access - not a race
-condition](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/threads/drawings/thread_nonrace_timing.png)
+condition](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/threads/drawings/thread_nonrace_timing.png)
 
 This access pattern will cause the variable `data` to be 4. The problem
 is when the instructions are executed in parallel.
 
 ![Thread access - race
-condition](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/threads/drawings/thread_race_timing.png)
+condition](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/threads/drawings/thread_race_timing.png)
 
 This access pattern will cause the variable `data` to be 2. This is
 undefined behavior and a race condition. What we want is one thread to

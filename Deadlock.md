@@ -53,7 +53,7 @@ system the higher the chance the method will work.
 ## Resource Allocation Graphs
 
 ![Resource allocation
-graph<span label="ragfigure"></span>](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/rag.png)
+graph<span label="ragfigure"></span>](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/rag.png)
 
 One such way is modeling the system with a resource allocation graph
 (RAG). A resource allocation graph tracks which resource is held by
@@ -102,7 +102,7 @@ resources as nodes.
 ```
 
 ![Graph based
-Deadlock](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/deadlock.png)
+Deadlock](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/deadlock.png)
 
 ## Coffman Conditions
 
@@ -354,7 +354,7 @@ forks, but one can eat with a single fork so we rule this out. However,
 these chopsticks are shared with his neighbor.
 
 ![Dining
-Philosophers](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/dining.png)
+Philosophers](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/dining.png)
 
 Is it possible to design an efficient solution such that all
 philosophers get to eat? Or, will some philosophers starve, never
@@ -393,7 +393,7 @@ is a simple resource allocation graph that shows how the system could be
 deadlocked
 
 ![Left right dining philosopher
-cycle](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/dining_naive.png)
+cycle](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/dining_naive.png)
 
 So now you are thinking about breaking one of the Coffman Conditions.
 Let’s break Hold and Wait\!
@@ -431,7 +431,7 @@ right and so on. Here is what a time evolution of the system would look
 like.
 
 ![Livelock
-Failure](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/dining_livelock.png)
+Failure](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/dining_livelock.png)
 
 We have now livelocked our solution\! Our poor philosophers are still
 starving, so let’s give them some proper solutions.
@@ -478,7 +478,7 @@ left then the right fork which is what we needed to show.
 **(Optional) ■**  
 
 ![Arbitrator
-Diagram](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/dining_arbitrator.png)
+Diagram](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/dining_arbitrator.png)
 
 ### Leaving the Table (Stallings’ Solution)
 
@@ -527,7 +527,7 @@ Here is a visualization of the worst-case. The system is about to
 deadlock, but the approach resolves it.
 
 ![Stalling solution almost
-deadlock](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/dining_stalling.png)
+deadlock](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/dining_stalling.png)
 
 ### Partial Ordering (Dijkstra’s Solution)
 
@@ -587,7 +587,7 @@ show.
 **(Optional) ■**  
 
 ![Stalling solution partial
-deadlock](https://raw.githubusercontent.com/illinois-cs241/coursebook/master/deadlock/drawings/dining_partial.png)
+deadlock](https://raw.githubusercontent.com/pkgamma/cs241-coursebook-clone-fa19/master/deadlock/drawings/dining_partial.png)
 
 ### Extra: Clean/Dirty Forks (Chandy/Misra Solution)
 
